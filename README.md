@@ -1,6 +1,6 @@
 ## Mercurius für Windows
 
-Schlanke E-Mail im Terminal: IMAP und SMTP, **nur verschlüsselt** (TLS oder STARTTLS, das
+Schlanke E-Mail mit Tastatur und Maus: IMAP und SMTP, **nur verschlüsselt** (TLS oder STARTTLS, das
 Zertifikat des Servers wird geprüft). Lesen, antworten, weiterleiten, Anhänge, mehrere Konten,
 Ordner, Suche über Claude. Windows 10 (ab 1809) oder 11, 64 Bit, keine Administratorrechte.
 
@@ -34,8 +34,9 @@ WEB.DE, T-Online, Posteo, iCloud füllen die Server selbst aus). Danach: **↑ �
 Anhänge kommen aus „Downloads“ oder über die Dateiauswahl von Windows (**o**); gespeicherte
 Anhänge landen in „Downloads“.
 
-Am besten läuft Mercurius im **Windows-Terminal** (unter Windows 11 Standard); dort klappen
-auch Maus und Einfügen mit Strg+V.
+Mercurius hat ein eigenes Fenster mit eigenem Symbol in der Taskleiste. **Strg+Plus/Minus**
+(oder Strg+Mausrad) ändert die Schriftgröße, **Strg+0** setzt sie zurück; Fenstergröße und
+Schrift merkt sich Mercurius. Einfügen mit **Strg+V**.
 
 ### Ablage und Sicherheit
 
