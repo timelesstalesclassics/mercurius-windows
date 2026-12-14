@@ -34,7 +34,13 @@ WEB.DE, T-Online, Posteo, iCloud füllen die Server selbst aus). Danach: **↑ �
 Anhänge kommen aus „Downloads“ oder über die Dateiauswahl von Windows (**o**); gespeicherte
 Anhänge landen in „Downloads“.
 
-Mercurius hat ein eigenes Fenster mit eigenem Symbol in der Taskleiste. **Strg+Plus/Minus**
+**HTML-Mails** erscheinen wie gestaltet (über Microsoft Edge WebView2, das unter Windows 10/11
+dabei ist) – aber ohne Skripte, ohne Cookies und ohne Nachladen: Bilder aus dem Netz (oft
+Zählpixel) bleiben gesperrt, bis Sie **b** drücken (**B**: für diesen Absender immer). Links
+öffnet Ihr Browser. **t** schaltet zwischen HTML und Text. `.eml`-Dateien öffnen Sie per
+Doppelklick bzw. „Öffnen mit → Mercurius“.
+
+Mercurius hat ein eigenes Fenster mit eigenem Symbol in der Taskleiste und eine Menüleiste. **Strg+Plus/Minus**
 (oder Strg+Mausrad) ändert die Schriftgröße, **Strg+0** setzt sie zurück; Fenstergröße und
 Schrift merkt sich Mercurius. Einfügen mit **Strg+V**.
 
